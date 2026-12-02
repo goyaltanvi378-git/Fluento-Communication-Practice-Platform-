@@ -1,0 +1,20 @@
+import { Router } from 'express';
+import * as c from '../controllers/interviewController.js';
+import { protect } from '../middleware/auth.js';
+import { validate } from '../middleware/validate.js';
+import { audioUpload } from '../middleware/upload.js';
+import { aiLimiter, uploadLimiter } from '../middleware/rateLimit.js';
+import { idParam, interviewAnswerSchema, interviewQuestionsSchema, interviewStartSchema } from '../validators/schemas.js';
+import { z } from 'zod';
+
+const r = Router();
+r.use(protect);
+r.get('/', c.history);
+r.post('/questions', aiLimiter, validate(interviewQuestionsSchema), c.questions);
+r.post('/', validate(interviewStartSchema), c.start);
+r.get('/:id', validate(idParam, 'params'), c.get);
+r.post('/:id/answer', aiLimiter, uploadLimiter, validate(idParam, 'params'), audioUpload, validate(interviewAnswerSchema), c.answer);
+r.post('/:id/finish', validate(idParam, 'params'), c.finish);
+r.get('/:id/answers/:index/audio', validate(idParam.extend({ index: z.coerce.number().int().min(0).max(7) }), 'params'), c.answerAudio);
+r.delete('/:id', validate(idParam, 'params'), c.remove);
+export default r;
