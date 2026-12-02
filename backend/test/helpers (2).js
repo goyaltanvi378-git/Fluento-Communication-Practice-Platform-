@@ -14,7 +14,7 @@ export async function boot(envOverrides = {}) {
   mongod = await MongoMemoryServer.create();
   const { connectDB } = await import('../src/config/db.js');
   await connectDB(mongod.getUri());
-  const { createApp } = await import('../src/app.js');
+  const { createApp } = await import('../src/app (2).js');
   return { app: createApp() };
 }
 
