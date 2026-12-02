@@ -1,0 +1,82 @@
+{
+  "speaking": {
+    "Daily Life": [
+      "Describe your perfect morning routine.",
+      "Talk about a small habit that improved your life.",
+      "What does a perfect weekend look like for you?",
+      "Describe your favourite place in your home."
+    ],
+    "Technology": [
+      "How has your smartphone changed the way you live?",
+      "Explain a technology you wish existed.",
+      "Is AI a helper or a threat? Share your view.",
+      "Describe an app you cannot live without."
+    ],
+    "Education": [
+      "What makes a great teacher?",
+      "Describe the best lesson you ever learned.",
+      "Should students have less homework? Why?",
+      "How do you prefer to learn new skills?"
+    ],
+    "Career": [
+      "Describe your dream job and why you want it.",
+      "Talk about a time you handled a difficult challenge at work or college.",
+      "What skills will matter most in the next 10 years?",
+      "How do you stay motivated when work is hard?"
+    ],
+    "Travel": [
+      "Describe the best trip you ever took.",
+      "If you could live in any country, where would it be?",
+      "Talk about a local place every visitor should see.",
+      "What do you always pack and why?"
+    ],
+    "Entertainment": [
+      "Describe a movie or series that inspired you.",
+      "Talk about your favourite kind of music and why.",
+      "What game or hobby do you enjoy most?",
+      "Who is a creator you admire and why?"
+    ]
+  },
+  "debate": [
+    {
+      "category": "Technology",
+      "title": "AI will replace human jobs."
+    },
+    {
+      "category": "Education",
+      "title": "Online education is better than offline education."
+    },
+    {
+      "category": "Society",
+      "title": "Social media does more harm than good."
+    },
+    {
+      "category": "Technology",
+      "title": "Technology makes people less social."
+    },
+    {
+      "category": "Environment",
+      "title": "Electric vehicles are the only solution to pollution."
+    },
+    {
+      "category": "Career",
+      "title": "Remote work is better than working from an office."
+    },
+    {
+      "category": "Education",
+      "title": "Exams are not a fair way to measure intelligence."
+    },
+    {
+      "category": "Society",
+      "title": "Celebrities have a duty to be role models."
+    },
+    {
+      "category": "Environment",
+      "title": "Plastic should be completely banned."
+    },
+    {
+      "category": "Career",
+      "title": "A degree matters less than skills today."
+    }
+  ]
+}

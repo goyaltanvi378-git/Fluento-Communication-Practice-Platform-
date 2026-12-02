@@ -1,0 +1,50 @@
+[
+  {
+    "badge": "first_words",
+    "name": "First Words",
+    "description": "Complete your first speaking session",
+    "icon": "mic"
+  },
+  {
+    "badge": "streak_3",
+    "name": "3-Day Streak",
+    "description": "Practise 3 days in a row",
+    "icon": "flame"
+  },
+  {
+    "badge": "streak_7",
+    "name": "7-Day Streak",
+    "description": "Practise 7 days in a row",
+    "icon": "flame"
+  },
+  {
+    "badge": "streak_30",
+    "name": "30-Day Streak",
+    "description": "Practise 30 days in a row",
+    "icon": "trophy"
+  },
+  {
+    "badge": "debate_rookie",
+    "name": "Debate Rookie",
+    "description": "Finish your first debate",
+    "icon": "swords"
+  },
+  {
+    "badge": "smooth_talker",
+    "name": "Smooth Talker",
+    "description": "Score 85+ fluency in a session",
+    "icon": "zap"
+  },
+  {
+    "badge": "social_butterfly",
+    "name": "Social Butterfly",
+    "description": "Make 3 friends",
+    "icon": "users"
+  },
+  {
+    "badge": "xp_1000",
+    "name": "XP Hunter",
+    "description": "Earn 1,000 XP",
+    "icon": "star"
+  }
+]
